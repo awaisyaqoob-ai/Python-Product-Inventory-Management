@@ -1,0 +1,86 @@
+[
+    {
+        "Id": 101,
+        "name": "Laptop",
+        "price": 40000,
+        "quantity": 30,
+        "category": "Electronics",
+        "dimensions": [
+            15,
+            10,
+            1
+        ]
+    },
+    {
+        "Id": 102,
+        "name": "Smartphone",
+        "price": 35000,
+        "quantity": 15,
+        "category": "Electronics",
+        "dimensions": [
+            6,
+            3,
+            0.3
+        ]
+    },
+    {
+        "Id": 103,
+        "name": "Watch",
+        "price": 2000,
+        "quantity": 40,
+        "category": "Electronics",
+        "dimensions": [
+            5,
+            5,
+            0.5
+        ]
+    },
+    {
+        "Id": 104,
+        "name": "Cables",
+        "price": 500,
+        "quantity": 100,
+        "category": "Electronics",
+        "dimensions": [
+            10,
+            1,
+            0.1
+        ]
+    },
+    {
+        "Id": 105,
+        "name": "Keyboard",
+        "price": 1500,
+        "quantity": 25,
+        "category": "Electronics",
+        "dimensions": [
+            15,
+            10,
+            1
+        ]
+    },
+    {
+        "Id": 106,
+        "name": "Camera",
+        "price": 500000,
+        "quantity": 25,
+        "category": "Electronics",
+        "dimensions": [
+            10,
+            8,
+            5
+        ]
+    },
+    {
+        "Id": 107,
+        "name": "Headphones",
+        "price": 3000,
+        "quantity": 20,
+        "category": "Electronics",
+        "dimensions": [
+            8,
+            6,
+            3
+        ]
+    }
+]
