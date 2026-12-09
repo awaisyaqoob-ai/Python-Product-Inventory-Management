@@ -1,0 +1,51 @@
+[
+    {
+        "Id": 101,
+        "name": "Laptop",
+        "price": 40000.0,
+        "quantity": 30,
+        "category": "Electronics"
+    },
+    {
+        "Id": 102,
+        "name": "Smartphone",
+        "price": 35000.0,
+        "quantity": 15,
+        "category": "Electronics"
+    },
+     {
+        "Id": 103,
+        "name": "Watch",
+        "price": 2000.0,
+        "quantity": 40,
+        "category": "Electronics"
+    },
+    {
+        "Id": 104,
+        "name": "Cables",
+        "price": 500.0,
+        "quantity": 100,
+        "category": "Electronics"
+    },
+     {
+        "Id": 105,
+        "name": "Keyboard",
+        "price": 1500.0,
+        "quantity": 25,
+        "category": "Electronics"
+    },
+    {
+        "Id": 106,
+        "name": "Camera",
+        "price": 500000.0,
+        "quantity": 25,
+        "category": "Electronics"
+    },
+    {
+        "Id": 107,
+        "name": "Headphones",
+        "price": 3000.0,
+        "quantity": 20,
+        "category": "Electronics"
+    }
+]
