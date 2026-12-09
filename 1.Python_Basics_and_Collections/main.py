@@ -137,7 +137,7 @@ def main():
     }
 
     if search_by_id(products, 107) is None:
-        aded_product = add_product(products, new_product)
+        added_product = add_product(products, new_product)
         print("\nNew Product Added:", added_product)
     else:
         print("\nProduct 107 already exists.")
@@ -146,7 +146,7 @@ def main():
     print("\nUpdated Product:", updated_product)
 
     found_product = search_by_id(products, 101)
-    print("\nProduct Found: ", found_product)
+    print("\nProduct Found:", found_product)
 
     order = [
         {"Id": 101, "quantity": 2},
