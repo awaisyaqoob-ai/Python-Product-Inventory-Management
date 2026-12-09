@@ -20,7 +20,7 @@
         "quantity": 40,
         "category": "Electronics"
     },
-    {
+     {
         "Id": 104,
         "name": "Cables",
         "price": 500.0,
@@ -41,7 +41,7 @@
         "quantity": 25,
         "category": "Electronics"
     },
-    {
+     {
         "Id": 107,
         "name": "Headphones",
         "price": 3000.0,
